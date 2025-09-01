@@ -1,0 +1,360 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Logo */
+.logo a{
+  font-family: "Great Vibes", cursive;
+  text-decoration: none;
+  color: #FFD615;
+  font-size: 40px;
+}
+.logo i {
+  color: #FFD615;
+  font-size: 40px;
+}
+
+/* Navbar */
+.nav-list ul{
+  list-style-type: none;
+  padding-top: 15px;
+}
+.nav-list a{
+  text-decoration: none;
+  color: white;
+}
+.nav-list li{
+  display: inline-block; 
+  text-transform: uppercase;
+  font-size: 12px;
+  padding:0px 16px;
+  letter-spacing: 2px;
+}
+.logo{ float: left; }
+.nav-list{ float: right; }
+.clear{ clear: both; }
+.nav{
+  margin: auto;
+  width: 74%;
+  position: absolute;
+  top: 30px;
+  left: 13%;
+  color: white;
+}
+
+/* Header */
+.header{
+  background-image: url(./photo_2025-09-01_13-51-44.jpg);
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+.header-section .text{
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 6px;
+  width: 40%;
+  float: left;
+  text-align: center;
+  color: white;
+  padding-top: 3px;
+}
+.line{
+  border-top: 2px solid white;
+  height: 1px;
+  width: 29%;
+  float: left;
+  margin-top: 12px;
+}
+.header-section{
+  width: 40%;
+  margin: auto;
+  padding-top: 240px;
+}
+.heading-header{
+  color: white;
+  font-weight: 700;
+  letter-spacing: 10px;
+  font-size: 44px;
+  font-family: Lora;
+  line-height: 53px;
+  text-transform: uppercase;
+  text-align: center;
+  margin-top: 20px;
+}
+@font-face {
+  font-family: Lora;
+  src: url(./Lora-Italic-VariableFont_wght.ttf);
+}
+.love{ color: #FFD615; }
+.parag-header{
+  color: white;
+  text-align: center;
+  font-size: 18px;
+  line-height: 27px;
+  margin: 10px 0px 16px;
+}
+.header-buttons{ text-align: center; }
+.header-buttons button{
+  border: 1px solid #FFD615;
+  padding: 8px 22px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.part-button{ background-color: #FFD615; color: white; }
+.read-button{ background-color: transparent; color: #FFD615; }
+.read-button:hover{ background-color: #FFD615; color: white; }
+
+/* Main (About) */
+.main-img{
+  height: 600px;
+  width: 50%;
+  background-image: url(./photo_2025-09-01_13-51-51.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  float: left;
+}
+.main-text{
+  float: left;
+  width: 40%;
+  padding-left: 45px;
+  padding-top: 100px;
+}
+.main-text h3{
+  font-family: Lora;
+  line-height: 45px;
+  font-size: 27px;
+  font-weight: 700;
+  padding-bottom: 30px;
+}
+.main-text p{ margin: 0px 0px 16px; }
+.main-text ul{ list-style-type: none; }
+.main-text p , .main-text li{
+  color: #999;
+  line-height: 28.8px;
+}
+.main-text i {
+  color: #FFD615;
+  margin-right: 5px;
+}
+
+/* Stats */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  text-align: center;
+  margin: 80px auto;
+  width: 80%;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+  padding: 40px 0;
+}
+.stat-item { padding: 20px; border-right: 1px solid #eee; }
+.stat-item:last-child { border-right: none; }
+.stat-item i {
+  font-size: 40px;
+  color: #FFD615;
+  margin-bottom: 15px;
+}
+.stat-item h2 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+.stat-item p { font-size: 14px; font-weight: 600; color: #444; text-transform: uppercase; }
+
+/* Services Title */
+.services {
+  text-align: center;
+  margin: 60px auto;
+  width: 70%;
+}
+.line-service {
+  display: inline-block;
+  width: 80px;
+  height: 1px;
+  background: #ddd;
+  vertical-align: middle;
+  margin: 0 10px;
+}
+.service-text {
+  font-size: 12px;
+  letter-spacing: 5px;
+  color: #999;
+  text-transform: uppercase;
+}
+.services-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 20px 0;
+}
+.services-desc {
+  font-size: 16px;
+  color: #888;
+}
+
+/* Services Items */
+.services-items {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 50px auto;
+  width: 85%;
+}
+.service-box {
+  text-align: center;
+  padding: 20px;
+  flex: 1 1 200px;
+  margin: 15px;
+}
+.service-box i {
+  font-size: 50px;
+  color: #FFD615;
+  margin-bottom: 20px;
+}
+.service-box h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+.service-box p {
+  font-size: 15px;
+  color: #888;
+  line-height: 1.5;
+}
+
+/* Sermons Section */
+.sermons {
+  width: 85%;
+  margin: 60px auto;
+}
+.sermon-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+.sermon-card {
+  width: 30%;
+  text-align: center;
+}
+.sermon-img {
+  position: relative;
+  background: linear-gradient(to bottom, #ddd, #f9f9f9);
+  height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.overlay {
+  text-align: center;
+  color: white;
+}
+.overlay p {
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 5px;
+}
+.overlay h4 {
+  font-family: "Great Vibes", cursive;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+.sermon-buttons button {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  font-size: 12px;
+  padding: 6px 14px;
+  margin: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.sermon-buttons button:hover {
+  background: white;
+  color: #444;
+}
+.sermon-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+.sermon-date {
+  font-size: 12px;
+  color: #888;
+}
+
+/* ================== Footer ================== */
+.footer {
+  background: #111;
+  padding: 50px 20px 20px;
+  color: #bbb;
+}
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+.footer h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+.footer h2 .highlight {
+  color: #FFD700;
+  font-weight: bold;
+}
+.footer h3 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+.footer p {
+  line-height: 1.6;
+}
+.footer .highlight {
+  color: #FFD700;
+}
+.footer .muted {
+  color: #888;
+}
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-links ul li {
+  margin-bottom: 10px;
+}
+.footer-links ul li a {
+  color: #bbb;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.footer-links ul li a:hover {
+  color: #FFD700;
+}
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 18px;
+  color: #bbb;
+  transition: 0.3s;
+}
+.social-icons a:hover {
+  color: #FFD700;
+}
+.footer-hours p {
+  margin-bottom: 15px;
+}
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 14px;
+  border-top: 1px solid #333;
+  margin-top: 30px;
+}
